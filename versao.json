@@ -1,5 +1,5 @@
 {
- "versao": "3.0.1",
- "pacote": "https://autoorc.esquadsolution.com.br/AutoOrc-3.0.1.zip",
- "novidades": "- Formato do código da obra configurável no config.ini ([gravacao] formato_codigo).\n- Textos maiores do que o campo do CEM aceita são cortados no tamanho certo (a simulação mostra o que foi cortado).\n- Atualização automática pelo site."
+ "versao": "3.0.2",
+ "pacote": "https://autoorc.esquadsolution.com.br/AutoOrc-3.0.2.zip",
+ "novidades": "- Corrigido: esquadrias gravadas no CEM sem cor (e por isso sem aparecer) quando a obra de orçamento mais recente ainda estava vazia. A obra modelo agora precisa ter cor e esquadrias.\n- A descrição de modelos sem variáveis padrão vem sempre da tabela desta obra."
 }
